@@ -1,9 +1,12 @@
 {
   "version": "1.3.0",
   "schema_version": 2,
-  "generated_at": "2026-11-30T02:17:44Z",
-  "update_mode": "live",
-  "failures": [],
+  "generated_at": "2026-12-01T09:38:12Z",
+  "update_mode": "partial",
+  "failures": [
+    "HULIANWANG: 500 Server Error: Internal Server Error for url: https://celestrak.org/NORAD/elements/gp.php?GROUP=HULIANWANG&FORMAT=JSON",
+    "QIANFAN: 상위 출처 요청 중단: 500 Server Error: Internal Server Error for url: https://celestrak.org/NORAD/elements/gp.php?GROUP=HULIANWANG&FORMAT=JSON"
+  ],
   "constellations": [
     {
       "id": "starlink",
@@ -18,7 +21,7 @@
       "planned_satellites": 15000,
       "planned_label": "15,000 authorized",
       "note": "Tracked count is refreshed from CelesTrak; 9,600 was SpaceX's March 31, 2026 reference figure.",
-      "tracked_in_orbit": 11181,
+      "tracked_in_orbit": 11179,
       "tracked_source": "celestrak",
       "count_scope": "all_catalogued",
       "plan_metric": "authorized",
@@ -39,19 +42,19 @@
       ],
       "tracked_launched_this_year": 2295,
       "tracking_year": 2026,
-      "avg_altitude_km": 456.7,
+      "avg_altitude_km": 456.5,
       "avg_inclination_deg": 57.2,
-      "last_data_date": "2026-11-30",
+      "last_data_date": "2026-12-01",
       "epoch_min": "2026-11-19T14:27:04Z",
-      "epoch_max": "2026-11-30T00:01:48Z",
+      "epoch_max": "2026-12-01T06:14:02Z",
       "observation": {
         "status": "fresh",
-        "last_attempt_at": "2026-11-30T02:17:44Z",
-        "last_success_at": "2026-11-30T02:17:44Z",
+        "last_attempt_at": "2026-12-01T09:38:12Z",
+        "last_success_at": "2026-12-01T09:38:12Z",
         "error": null,
         "membership": {
           "known_objects": 11318,
-          "present_objects": 11181,
+          "present_objects": 11179,
           "first_batch": false,
           "added": 0,
           "missing": 2
@@ -62,8 +65,8 @@
           "source_id": "celestrak_groups",
           "metric": "tracked",
           "scope": "all_catalogued",
-          "value": 11181,
-          "date": "2026-11-30",
+          "value": 11179,
+          "date": "2026-12-01",
           "qualifier": "exact",
           "origin_id": "18sds_gp",
           "approx": false
@@ -104,8 +107,8 @@
                 "source_id": "celestrak_groups",
                 "metric": "tracked",
                 "scope": "all_catalogued",
-                "value": 11181,
-                "date": "2026-11-30",
+                "value": 11179,
+                "date": "2026-12-01",
                 "qualifier": "exact",
                 "origin_id": "18sds_gp",
                 "approx": false
@@ -192,13 +195,13 @@
       "tracking_year": 2026,
       "avg_altitude_km": 1197.4,
       "avg_inclination_deg": 87.9,
-      "last_data_date": "2026-11-29",
-      "epoch_min": "2026-11-27T02:42:49Z",
-      "epoch_max": "2026-11-29T22:00:01Z",
+      "last_data_date": "2026-12-01",
+      "epoch_min": "2026-11-27T21:45:19Z",
+      "epoch_max": "2026-12-01T06:00:02Z",
       "observation": {
         "status": "fresh",
-        "last_attempt_at": "2026-11-30T02:17:44Z",
-        "last_success_at": "2026-11-30T02:17:44Z",
+        "last_attempt_at": "2026-12-01T09:38:12Z",
+        "last_success_at": "2026-12-01T09:38:12Z",
         "error": null,
         "membership": {
           "known_objects": 651,
@@ -214,7 +217,7 @@
           "metric": "tracked",
           "scope": "all_catalogued",
           "value": 651,
-          "date": "2026-11-29",
+          "date": "2026-12-01",
           "qualifier": "exact",
           "origin_id": "18sds_gp",
           "approx": false
@@ -246,7 +249,7 @@
                 "metric": "tracked",
                 "scope": "all_catalogued",
                 "value": 651,
-                "date": "2026-11-29",
+                "date": "2026-12-01",
                 "qualifier": "exact",
                 "origin_id": "18sds_gp",
                 "approx": false
@@ -313,13 +316,13 @@
       "tracking_year": 2026,
       "avg_altitude_km": 612.4,
       "avg_inclination_deg": 51.9,
-      "last_data_date": "2026-11-29",
-      "epoch_min": "2026-11-26T09:56:22Z",
-      "epoch_max": "2026-11-29T20:14:11Z",
+      "last_data_date": "2026-12-01",
+      "epoch_min": "2026-11-27T08:25:09Z",
+      "epoch_max": "2026-12-01T04:01:23Z",
       "observation": {
         "status": "fresh",
-        "last_attempt_at": "2026-11-30T02:17:44Z",
-        "last_success_at": "2026-11-30T02:17:44Z",
+        "last_attempt_at": "2026-12-01T09:38:12Z",
+        "last_success_at": "2026-12-01T09:38:12Z",
         "error": null,
         "membership": {
           "known_objects": 427,
@@ -335,7 +338,7 @@
           "metric": "tracked",
           "scope": "all_catalogued",
           "value": 427,
-          "date": "2026-11-29",
+          "date": "2026-12-01",
           "qualifier": "exact",
           "origin_id": "18sds_gp",
           "approx": false
@@ -377,7 +380,7 @@
                 "metric": "tracked",
                 "scope": "all_catalogued",
                 "value": 427,
-                "date": "2026-11-29",
+                "date": "2026-12-01",
                 "qualifier": "exact",
                 "origin_id": "18sds_gp",
                 "approx": false
@@ -547,17 +550,10 @@
       "epoch_min": "2026-11-25T17:05:38Z",
       "epoch_max": "2026-11-29T20:23:09Z",
       "observation": {
-        "status": "fresh",
-        "last_attempt_at": "2026-11-30T02:17:44Z",
+        "status": "stale",
+        "last_attempt_at": "2026-12-01T09:38:12Z",
         "last_success_at": "2026-11-30T02:17:44Z",
-        "error": null,
-        "membership": {
-          "known_objects": 253,
-          "present_objects": 248,
-          "first_batch": false,
-          "added": 0,
-          "missing": 0
-        }
+        "error": "500 Server Error: Internal Server Error for url: https://celestrak.org/NORAD/elements/gp.php?GROUP=HULIANWANG&FORMAT=JSON"
       },
       "crosscheck_points": [
         {
@@ -664,17 +660,10 @@
       "epoch_min": "2026-11-25T14:43:58Z",
       "epoch_max": "2026-11-29T20:26:50Z",
       "observation": {
-        "status": "fresh",
-        "last_attempt_at": "2026-11-30T02:17:44Z",
+        "status": "stale",
+        "last_attempt_at": "2026-12-01T09:38:12Z",
         "last_success_at": "2026-11-30T02:17:44Z",
-        "error": null,
-        "membership": {
-          "known_objects": 275,
-          "present_objects": 275,
-          "first_batch": false,
-          "added": 0,
-          "missing": 0
-        }
+        "error": "상위 출처 요청 중단: 500 Server Error: Internal Server Error for url: https://celestrak.org/NORAD/elements/gp.php?GROUP=HULIANWANG&FORMAT=JSON"
       },
       "crosscheck_points": [
         {
