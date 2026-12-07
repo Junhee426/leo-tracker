@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
   "schema_version": 2,
-  "generated_at": "2026-12-06T01:57:08Z",
+  "generated_at": "2026-12-07T02:08:53Z",
   "update_mode": "live",
   "failures": [],
   "constellations": [
@@ -39,22 +39,22 @@
       ],
       "tracked_launched_this_year": 2295,
       "tracking_year": 2026,
-      "avg_altitude_km": 455.6,
+      "avg_altitude_km": 455.4,
       "avg_inclination_deg": 57.2,
-      "last_data_date": "2026-12-05",
+      "last_data_date": "2026-12-06",
       "epoch_min": "2026-11-19T14:27:04Z",
-      "epoch_max": "2026-12-05T22:28:44Z",
+      "epoch_max": "2026-12-06T22:25:55Z",
       "observation": {
         "status": "fresh",
-        "last_attempt_at": "2026-12-06T01:57:08Z",
-        "last_success_at": "2026-12-06T01:57:08Z",
+        "last_attempt_at": "2026-12-07T02:08:53Z",
+        "last_success_at": "2026-12-07T02:08:53Z",
         "error": null,
         "membership": {
           "known_objects": 11318,
           "present_objects": 11174,
           "first_batch": false,
           "added": 0,
-          "missing": 2
+          "missing": 0
         }
       },
       "crosscheck_points": [
@@ -63,7 +63,7 @@
           "metric": "tracked",
           "scope": "all_catalogued",
           "value": 11174,
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "qualifier": "exact",
           "origin_id": "18sds_gp",
           "approx": false
@@ -105,7 +105,7 @@
                 "metric": "tracked",
                 "scope": "all_catalogued",
                 "value": 11174,
-                "date": "2026-12-05",
+                "date": "2026-12-06",
                 "qualifier": "exact",
                 "origin_id": "18sds_gp",
                 "approx": false
@@ -192,13 +192,13 @@
       "tracking_year": 2026,
       "avg_altitude_km": 1197.4,
       "avg_inclination_deg": 87.9,
-      "last_data_date": "2026-12-05",
-      "epoch_min": "2026-12-03T13:35:01Z",
-      "epoch_max": "2026-12-05T15:59:11Z",
+      "last_data_date": "2026-12-06",
+      "epoch_min": "2026-12-04T13:26:54Z",
+      "epoch_max": "2026-12-06T20:30:05Z",
       "observation": {
         "status": "fresh",
-        "last_attempt_at": "2026-12-06T01:57:08Z",
-        "last_success_at": "2026-12-06T01:57:08Z",
+        "last_attempt_at": "2026-12-07T02:08:53Z",
+        "last_success_at": "2026-12-07T02:08:53Z",
         "error": null,
         "membership": {
           "known_objects": 651,
@@ -214,7 +214,7 @@
           "metric": "tracked",
           "scope": "all_catalogued",
           "value": 651,
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "qualifier": "exact",
           "origin_id": "18sds_gp",
           "approx": false
@@ -246,7 +246,7 @@
                 "metric": "tracked",
                 "scope": "all_catalogued",
                 "value": 651,
-                "date": "2026-12-05",
+                "date": "2026-12-06",
                 "qualifier": "exact",
                 "origin_id": "18sds_gp",
                 "approx": false
@@ -313,13 +313,13 @@
       "tracking_year": 2026,
       "avg_altitude_km": 613.0,
       "avg_inclination_deg": 51.9,
-      "last_data_date": "2026-12-05",
-      "epoch_min": "2026-12-03T04:36:39Z",
-      "epoch_max": "2026-12-05T20:19:08Z",
+      "last_data_date": "2026-12-06",
+      "epoch_min": "2026-12-04T01:23:50Z",
+      "epoch_max": "2026-12-06T20:08:37Z",
       "observation": {
         "status": "fresh",
-        "last_attempt_at": "2026-12-06T01:57:08Z",
-        "last_success_at": "2026-12-06T01:57:08Z",
+        "last_attempt_at": "2026-12-07T02:08:53Z",
+        "last_success_at": "2026-12-07T02:08:53Z",
         "error": null,
         "membership": {
           "known_objects": 427,
@@ -335,7 +335,7 @@
           "metric": "tracked",
           "scope": "all_catalogued",
           "value": 427,
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "qualifier": "exact",
           "origin_id": "18sds_gp",
           "approx": false
@@ -377,7 +377,7 @@
                 "metric": "tracked",
                 "scope": "all_catalogued",
                 "value": 427,
-                "date": "2026-12-05",
+                "date": "2026-12-06",
                 "qualifier": "exact",
                 "origin_id": "18sds_gp",
                 "approx": false
@@ -541,15 +541,15 @@
       ],
       "tracked_launched_this_year": 112,
       "tracking_year": 2026,
-      "avg_altitude_km": 1144.3,
+      "avg_altitude_km": 1144.4,
       "avg_inclination_deg": 58.8,
-      "last_data_date": "2026-12-05",
+      "last_data_date": "2026-12-06",
       "epoch_min": "2026-12-02T15:07:27Z",
-      "epoch_max": "2026-12-05T20:35:35Z",
+      "epoch_max": "2026-12-06T20:49:35Z",
       "observation": {
         "status": "fresh",
-        "last_attempt_at": "2026-12-06T01:57:08Z",
-        "last_success_at": "2026-12-06T01:57:08Z",
+        "last_attempt_at": "2026-12-07T02:08:53Z",
+        "last_success_at": "2026-12-07T02:08:53Z",
         "error": null,
         "membership": {
           "known_objects": 253,
@@ -565,7 +565,7 @@
           "metric": "tracked",
           "scope": "all_catalogued",
           "value": 248,
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "qualifier": "exact",
           "origin_id": "18sds_gp",
           "approx": false
@@ -597,7 +597,7 @@
                 "metric": "tracked",
                 "scope": "all_catalogued",
                 "value": 248,
-                "date": "2026-12-05",
+                "date": "2026-12-06",
                 "qualifier": "exact",
                 "origin_id": "18sds_gp",
                 "approx": false
@@ -658,15 +658,15 @@
       ],
       "tracked_launched_this_year": 167,
       "tracking_year": 2026,
-      "avg_altitude_km": 1035.6,
+      "avg_altitude_km": 1035.8,
       "avg_inclination_deg": 89.0,
-      "last_data_date": "2026-12-05",
+      "last_data_date": "2026-12-06",
       "epoch_min": "2026-12-03T12:43:37Z",
-      "epoch_max": "2026-12-05T19:59:56Z",
+      "epoch_max": "2026-12-06T20:51:53Z",
       "observation": {
         "status": "fresh",
-        "last_attempt_at": "2026-12-06T01:57:08Z",
-        "last_success_at": "2026-12-06T01:57:08Z",
+        "last_attempt_at": "2026-12-07T02:08:53Z",
+        "last_success_at": "2026-12-07T02:08:53Z",
         "error": null,
         "membership": {
           "known_objects": 275,
@@ -682,7 +682,7 @@
           "metric": "tracked",
           "scope": "all_catalogued",
           "value": 275,
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "qualifier": "exact",
           "origin_id": "18sds_gp",
           "approx": false
@@ -724,7 +724,7 @@
                 "metric": "tracked",
                 "scope": "all_catalogued",
                 "value": 275,
-                "date": "2026-12-05",
+                "date": "2026-12-06",
                 "qualifier": "exact",
                 "origin_id": "18sds_gp",
                 "approx": false
