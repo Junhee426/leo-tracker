@@ -1,5 +1,37 @@
 [
   {
+    "event_id": "2026-12-15T15:09:02Z:starlink:tracking_update",
+    "date": "2026-12-15",
+    "observed_at": "2026-12-15T15:09:02Z",
+    "constellation_id": "starlink",
+    "constellation": "Starlink",
+    "type": "tracking_update",
+    "field": "Tracked in orbit",
+    "previous": 11152,
+    "current": 11149,
+    "source_id": "celestrak_groups",
+    "previous_source": "celestrak",
+    "current_source": "celestrak",
+    "previous_date": "2026-12-14",
+    "current_date": "2026-12-15"
+  },
+  {
+    "event_id": "2026-12-15T15:09:02Z:guowang:tracking_update",
+    "date": "2026-12-15",
+    "observed_at": "2026-12-15T15:09:02Z",
+    "constellation_id": "guowang",
+    "constellation": "Guowang / SatNet",
+    "type": "tracking_update",
+    "field": "Tracked in orbit",
+    "previous": 248,
+    "current": 257,
+    "source_id": "celestrak_groups",
+    "previous_source": "celestrak",
+    "current_source": "celestrak",
+    "previous_date": "2026-12-14",
+    "current_date": "2026-12-15"
+  },
+  {
     "event_id": "2026-12-14T09:13:06Z:starlink:tracking_update",
     "date": "2026-12-14",
     "observed_at": "2026-12-14T09:13:06Z",
