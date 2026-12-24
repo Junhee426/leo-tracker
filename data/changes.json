@@ -1,5 +1,37 @@
 [
   {
+    "event_id": "2026-12-24T00:58:46Z:starlink:tracking_update",
+    "date": "2026-12-24",
+    "observed_at": "2026-12-24T00:58:46Z",
+    "constellation_id": "starlink",
+    "constellation": "Starlink",
+    "type": "tracking_update",
+    "field": "Tracked in orbit",
+    "previous": 11137,
+    "current": 11136,
+    "source_id": "celestrak_groups",
+    "previous_source": "celestrak",
+    "current_source": "celestrak",
+    "previous_date": "2026-12-22",
+    "current_date": "2026-12-23"
+  },
+  {
+    "event_id": "2026-12-24T00:58:46Z:amazon_leo:tracking_update",
+    "date": "2026-12-24",
+    "observed_at": "2026-12-24T00:58:46Z",
+    "constellation_id": "amazon_leo",
+    "constellation": "Amazon Leo",
+    "type": "tracking_update",
+    "field": "Tracked in orbit",
+    "previous": 427,
+    "current": 451,
+    "source_id": "celestrak_groups",
+    "previous_source": "celestrak",
+    "current_source": "celestrak",
+    "previous_date": "2026-12-22",
+    "current_date": "2026-12-23"
+  },
+  {
     "event_id": "2026-12-23T00:50:47Z:guowang:tracking_update",
     "date": "2026-12-23",
     "observed_at": "2026-12-23T00:50:47Z",
