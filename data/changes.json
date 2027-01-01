@@ -1,5 +1,21 @@
 [
   {
+    "event_id": "2027-01-01T01:43:45Z:starlink:tracking_update",
+    "date": "2027-01-01",
+    "observed_at": "2027-01-01T01:43:45Z",
+    "constellation_id": "starlink",
+    "constellation": "Starlink",
+    "type": "tracking_update",
+    "field": "Tracked in orbit",
+    "previous": 11166,
+    "current": 11150,
+    "source_id": "celestrak_groups",
+    "previous_source": "celestrak",
+    "current_source": "celestrak",
+    "previous_date": "2026-12-30",
+    "current_date": "2026-12-31"
+  },
+  {
     "event_id": "2026-12-31T01:23:46Z:starlink:tracking_update",
     "date": "2026-12-31",
     "observed_at": "2026-12-31T01:23:46Z",
